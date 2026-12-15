@@ -8,7 +8,8 @@ title: Recent Presentations
 
 # Recent talks and presentations
 
-`15/12/26.`  Colloquium invited Talk.  Department of   English Literature and Linguistics, Bar Ilan University.
+`15/12/26.`  Weak Crossover and Global Competition. Colloquium invited Talk.  Department of English Literature and Linguistics, Bar Ilan University.
+  [[Handout](https://drive.google.com/file/d/1SMQhHWSV5-3JPLXCUpJGeuYUdDTFWS0K/view?usp=drivesdk)].
 
 `12/11/26.`  Colloquium invited Talk.  Department of   Linguistics, Tel Aviv University.
 
